@@ -1,0 +1,18 @@
+.container-checkout {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+.checkout-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+}
