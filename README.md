@@ -1,16 +1,18 @@
-# React + Vite
+Projeto Checkout Gamificado
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Para executar:
 
-Currently, two official plugins are available:
+1. Abra a pasta no VS Code
+2. Execute no terminal:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+npm install
 
-## React Compiler
+3. Em um terminal execute:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npm run server
 
-## Expanding the ESLint configuration
+4. Em outro terminal execute:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+npm run dev
+
+5. Abra o endereço informado pelo Vite (normalmente http://localhost:5173)
