@@ -16,3 +16,6 @@ npm run server
 npm run dev
 
 5. Abra o endereço informado pelo Vite (normalmente http://localhost:5173)
+
+6. Link do relatório: https://drive.google.com/file/d/1IquLk6048L3UXziMaqzLdCMQi5uT1s2s/view?usp=drive_link
+7. Link da apresentação: https://drive.google.com/file/d/14pVIaynwKImtHUIWaAuXu4_-U7ATvjAs/view?usp=drive_link
